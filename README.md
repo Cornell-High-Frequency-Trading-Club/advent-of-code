@@ -1,0 +1,26 @@
+
+# Cornell HFTC - AoC
+
+
+<img src="assets/hftc-bear-christmas-red.png" alt="Cornell bear in a Santa hat leaning on HFTC" width="560">
+
+Cornell High Frequency Trading Club Advent of Code solutions. 
+
+Bylaws: 
+- NO AI, whatsover
+- Don't commit your input
+- Create your own directory.
+
+
+
+
+
+## Leaderboard
+
+
+
+<!-- leaderboard:start -->
+| Rank | Name | Stars | Local score | Days completed |
+|------|------|-------|-------------|----------------|
+| 1 | luddefell | 2 | 2 | 1 |
+<!-- leaderboard:end -->
