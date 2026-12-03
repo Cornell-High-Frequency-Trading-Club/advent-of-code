@@ -22,7 +22,8 @@ Bylaws:
 <!-- leaderboard:start -->
 | Rank | Name | Stars | Local score | Days completed |
 |------|------|-------|-------------|----------------|
-| 1 | luddefell | 5 | 5 | 2 |
+| 1 | luddefell | 5 | 10 | 2 |
+| 2 | sdhadlock | 0 | 0 | 0 |
 <!-- leaderboard:end -->
 
 this updates automatically join it with code: 5880387-31bc9e7c
