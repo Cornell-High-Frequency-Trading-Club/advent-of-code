@@ -6,7 +6,7 @@
   <img src="assets/hftc-bear-christmas-red.png" alt="Cornell bear in a Santa hat leaning on HFTC" width="560">
 </p>
 
-Cornell High Frequency Trading Club Advent of Code solutions. 
+Cornell High Frequency Trading Club [Advent of Code](https://adventofcode.com/) solutions. 
 
 Bylaws: 
 - NO AI, whatsover
