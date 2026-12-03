@@ -22,5 +22,5 @@ Bylaws:
 <!-- leaderboard:start -->
 | Rank | Name | Stars | Local score | Days completed |
 |------|------|-------|-------------|----------------|
-| 1 | luddefell | 2 | 2 | 1 |
+| 1 | luddefell | 4 | 4 | 2 |
 <!-- leaderboard:end -->
