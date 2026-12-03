@@ -13,6 +13,8 @@ distance_maps_orgins = {"r": {"r" : 6, "v" : 5, "b": 4, "g" : 3, "y" : 2, "o" : 
                             "v": {"v": 6, "b": 5, "g": 4, "y" : 3, "o" : 2, "r": 1}}
 # pattern: roygbv roygbvroygbvroygbvroygbvroygbvroygbvroygbv
 
+
+
 def rearange(data):
     past = "r"
     ## have to check the first R <-- probably doesnt matter
