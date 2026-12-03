@@ -2,8 +2,14 @@ name: Update leaderboard
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # AoC asks for no more than one request per 15 minutes
+    - cron: "11,41 * * * *"   # every 30 min; off the :00/:30 marks, where GitHub often drops scheduled runs
+  push:
+    branches: [main]          # also refresh whenever someone pushes a solution
   workflow_dispatch:
+
+concurrency:
+  group: leaderboard
+  cancel-in-progress: false
 
 permissions:
   contents: write
