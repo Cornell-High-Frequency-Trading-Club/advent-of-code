@@ -3,6 +3,9 @@ from collections import defaultdict
 with open("input_day3.txt") as f:
     raw_data = f.read().splitlines()
 
+# what if we could preprocess the data in a way and get the count across each
+    # HOW DO WE DO THIS
+
 
 def solve(data):
     # line pairs is dict of offsets to leftmost vertex
@@ -22,6 +25,9 @@ def solve(data):
                         # offset = tree - entry - 1
                         line_pairs[entry_index - tree[1] - 1].append(tree)
                     trees.append((line_index, entry_index))
+        # offset = (entry_index - tree[1]) + (line_index - tree[0]) -1
+
+    # part 2 additions above
     for offset in line_pairs:
         # line pair is a list of trees where a tree is a leftmost vertex of line_index and entry_index
         memory = defaultdict(tuple)
