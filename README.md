@@ -22,8 +22,9 @@ Bylaws:
 <!-- leaderboard:start -->
 | Rank | Name | Stars | Local score | Days completed |
 |------|------|-------|-------------|----------------|
-| 1 | luddefell | 5 | 10 | 2 |
-| 2 | sdhadlock | 2 | 2 | 1 |
+| 1 | luddefell | 5 | 15 | 2 |
+| 2 | Michael Grillo | 4 | 6 | 2 |
+| 3 | sdhadlock | 2 | 4 | 1 |
 <!-- leaderboard:end -->
 
 this updates automatically join it with code: 5880387-31bc9e7c
