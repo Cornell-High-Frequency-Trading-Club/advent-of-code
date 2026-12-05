@@ -4,7 +4,7 @@ Day 1 Advent of Coding
 from collections import Counter
 
 # Open file and split by '\n' 
-with open("input.txt") as input:
+with open("input1.txt") as input:
     nums = input.read().splitlines()
 
 # Convert to ints
