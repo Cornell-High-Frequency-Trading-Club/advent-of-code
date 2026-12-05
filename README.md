@@ -25,7 +25,7 @@ Bylaws:
 | 1 | luddefell | 5 | 20 | 2 |
 | 2 | Michael Grillo | 5 | 13 | 2 |
 | 3 | sdhadlock | 3 | 8 | 1 |
-| 4 | loganprosser | 2 | 2 | 1 |
+| 4 | loganprosser | 4 | 5 | 2 |
 <!-- leaderboard:end -->
 
 this updates automatically join it with code: 5880387-31bc9e7c
