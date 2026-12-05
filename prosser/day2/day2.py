@@ -39,10 +39,8 @@ distance = 0
 for i in range(len(input)):
     if i == 0:
         distance += matrix[0][indicies[input[i]]]
-        #print(f"moving from {input[0]} to {input[i]} distance: {matrix[indicies[input[i-1]]][indicies[input[i]]]}")
     else:
         distance += matrix[indicies[input[i-1]]][indicies[input[i]]]
-        #print(f"moving from {input[i-1]} to {input[i]} distance: {matrix[indicies[input[i-1]]][indicies[input[i]]]}")
     
 print(f"answer 1: {distance}\n\n")
 
