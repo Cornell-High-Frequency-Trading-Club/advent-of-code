@@ -1,8 +1,9 @@
 f = open('inputday5.txt', 'r')
 buttons = f.read().split()
 
-buttons = ['[9]', '[*9]', '[/2]', '[1->9]', '[oct]', '[bksp]']
+#buttons = ['[9]', '[*9]', '[/2]', '[1->9]', '[oct]', '[bksp]']
 
+# Definition for button operation on fancy microwave
 def button_operation(button, incoming_number):
     num_out = incoming_number
 
@@ -31,7 +32,7 @@ def button_operation(button, incoming_number):
 
     return num_out
 
-
+# Definition for button operation on fancier microwave
 def button_operation_capped(button, incoming_number):
     num_out = incoming_number
 
@@ -61,25 +62,9 @@ def button_operation_capped(button, incoming_number):
     if (num_out < 10000):
         return num_out
     else:
-        print(incoming_number, num_out)
         return incoming_number
 
-
-# print(button_operation('[*9]', 1))
-# print(button_operation('[/9]', 10))
-# print(button_operation('[bksp]', 8532))
-# print(button_operation('[4]', 1))
-
-
-# print(button_operation('[oct]', 80))
-#print(button_operation('[1->2]', 111))
-
-# number_0 = 0
-# number_0 = button_operation("[9]", number_0)
-# number_0 = button_operation("[9]", number_0)
-# number_0 = button_operation("[9]", number_0)
-# print(number_0)
-
+# Counting button presses on fancy microwave
 def fancy_microwave(buttons):
 
     obtainable_numbers = set()
@@ -108,112 +93,34 @@ def fancy_microwave(buttons):
                 num_obtained = button_operation_capped(button_2, num_obtained)
                 num_obtained = button_operation_capped(button_3, num_obtained)
                 obtainable_numbers.add(num_obtained)
-    print('next4')
-    # four buttons pressed
-    for button_1 in buttons:
-        for button_2 in buttons:
-            for button_3 in buttons:
-                for button_4 in buttons:
-                    num_obtained = 0
-                    num_obtained = button_operation_capped(button_1, num_obtained)
-                    num_obtained = button_operation_capped(button_2, num_obtained)
-                    num_obtained = button_operation_capped(button_3, num_obtained)
-                    num_obtained = button_operation_capped(button_4, num_obtained)
-                    obtainable_numbers.add(num_obtained)
-    print('next5')
-    # five buttons pressed
-    for button_1 in buttons:
-        for button_2 in buttons:
-            for button_3 in buttons:
-                for button_4 in buttons:
-                    for button_5 in buttons:
-                        num_obtained = 0
-                        num_obtained = button_operation_capped(button_1, num_obtained)
-                        num_obtained = button_operation_capped(button_2, num_obtained)
-                        num_obtained = button_operation_capped(button_3, num_obtained)
-                        num_obtained = button_operation_capped(button_4, num_obtained)
-                        num_obtained = button_operation_capped(button_5, num_obtained)
-                        obtainable_numbers.add(num_obtained)
-    print('next6')
-    # six buttons pressed
-    for button_1 in buttons:
-        for button_2 in buttons:
-            for button_3 in buttons:
-                for button_4 in buttons:
-                    for button_5 in buttons:
-                        for button_6 in buttons:
-                            num_obtained = 0
-                            num_obtained = button_operation_capped(button_1, num_obtained)
-                            num_obtained = button_operation_capped(button_2, num_obtained)
-                            num_obtained = button_operation_capped(button_3, num_obtained)
-                            num_obtained = button_operation_capped(button_4, num_obtained)
-                            num_obtained = button_operation_capped(button_5, num_obtained)
-                            num_obtained = button_operation_capped(button_6, num_obtained)
-                            obtainable_numbers.add(num_obtained)
-    # print('next7')
-    # # seven buttons pressed
-    # for button_1 in buttons:
-    #     for button_2 in buttons:
-    #         for button_3 in buttons:
-    #             for button_4 in buttons:
-    #                 for button_5 in buttons:
-    #                     for button_6 in buttons:
-    #                         for button_7 in buttons:
-    #                             num_obtained = 0
-    #                             num_obtained = button_operation_capped(button_1, num_obtained)
-    #                             num_obtained = button_operation_capped(button_2, num_obtained)
-    #                             num_obtained = button_operation_capped(button_3, num_obtained)
-    #                             num_obtained = button_operation_capped(button_4, num_obtained)
-    #                             num_obtained = button_operation_capped(button_5, num_obtained)
-    #                             num_obtained = button_operation_capped(button_6, num_obtained)
-    #                             num_obtained = button_operation_capped(button_7, num_obtained)
-    #                             obtainable_numbers.add(num_obtained)
-    # print('next8')
-    # # eight buttons pressed
-    # for button_1 in buttons:
-    #     for button_2 in buttons:
-    #         for button_3 in buttons:
-    #             for button_4 in buttons:
-    #                 for button_5 in buttons:
-    #                     for button_6 in buttons:
-    #                         for button_7 in buttons:
-    #                             for button_8 in buttons:
-    #                                 num_obtained = 0
-    #                                 num_obtained = button_operation_capped(button_1, num_obtained)
-    #                                 num_obtained = button_operation_capped(button_2, num_obtained)
-    #                                 num_obtained = button_operation_capped(button_3, num_obtained)
-    #                                 num_obtained = button_operation_capped(button_4, num_obtained)
-    #                                 num_obtained = button_operation_capped(button_5, num_obtained)
-    #                                 num_obtained = button_operation_capped(button_6, num_obtained)
-    #                                 num_obtained = button_operation_capped(button_7, num_obtained)
-    #                                 num_obtained = button_operation_capped(button_8, num_obtained)
-    #                                 obtainable_numbers.add(num_obtained)
-    # print("next")
-    # # nine buttons pressed
-    # for button_1 in buttons:
-    #     for button_2 in buttons:
-    #         for button_3 in buttons:
-    #             for button_4 in buttons:
-    #                 for button_5 in buttons:
-    #                     for button_6 in buttons:
-    #                         for button_7 in buttons:
-    #                             for button_8 in buttons:
-    #                                 for button_9 in buttons:
-    #                                     num_obtained = 0
-    #                                     num_obtained = button_operation_capped(button_1, num_obtained)
-    #                                     num_obtained = button_operation_capped(button_2, num_obtained)
-    #                                     num_obtained = button_operation_capped(button_3, num_obtained)
-    #                                     num_obtained = button_operation_capped(button_4, num_obtained)
-    #                                     num_obtained = button_operation_capped(button_5, num_obtained)
-    #                                     num_obtained = button_operation_capped(button_6, num_obtained)
-    #                                     num_obtained = button_operation_capped(button_7, num_obtained)
-    #                                     num_obtained = button_operation_capped(button_8, num_obtained)
-    #                                     num_obtained = button_operation_capped(button_9, num_obtained)
-    #                                     obtainable_numbers.add(num_obtained)
+    
+    sum = 0
+    for ob_num in obtainable_numbers:
+        sum += ob_num
+    return sum
+
+# Algorithm to count on the unlimited microwave
+def fancy_microwave_unlimited(buttons):
+
+    prev_obtainable_numbers = set()
+    obtainable_numbers = set()
+    new_obtainable_numbers = set()
+    obtainable_numbers.add(0)
+    new_obtainable_numbers.add(0)
+
+    # when the obtainable_numbers set stops changing, then it has concluded
+    while(obtainable_numbers != prev_obtainable_numbers):
+        for ob_num in obtainable_numbers:
+            for button in buttons:
+                num_obtained = ob_num
+                num_obtained = button_operation_capped(button, num_obtained)
+                new_obtainable_numbers.add(num_obtained)
+        prev_obtainable_numbers = obtainable_numbers.copy()
+        obtainable_numbers = new_obtainable_numbers.copy()
 
     sum = 0
     for ob_num in obtainable_numbers:
         sum += ob_num
     return sum
 
-print(fancy_microwave(buttons))
+print(fancy_microwave_unlimited(buttons))
