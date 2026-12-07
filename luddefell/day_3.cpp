@@ -15,7 +15,8 @@ int solve(const std::vector<std::string> & data) {
                 // data[0]-j is:
                 for (int k =  1; k< fmin(data.size()-i,data[0].size()-j);++k) {
                     // check normal
-                    if ((data[i+k][j] == '#') && (data[i][j+k] == '#') && (data[i+k][j+k] == '#')){
+                    if ((data[i+k][j] == '#') && (data[i][j+k] == '#') 
+                    && (data[i+k][j+k] == '#')){
                         num_patterns++;
                     }
                     // 2nd if statement here to check for rotations?
