@@ -18,4 +18,7 @@ for forest in forests:
         
 # for pee in poo:
 
-for i in range()
+for i in range(forests):
+    for k in range(i+1,forests):
+        # something
+        break
