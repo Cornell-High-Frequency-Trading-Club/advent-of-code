@@ -7,7 +7,7 @@ Day 5 Advent of Code
 
 
 
-def microwave ( command, current_display ):
+def microwave ( command, current_display: int ):
     # division 
     if command[1] == '/': 
         return current_display // int(command[2])
@@ -28,20 +28,34 @@ def microwave ( command, current_display ):
     # replace
     elif command[2] == '-':
         str_display = str(current_display)
-        for i in range(len(str_display)):
-            if str_display[i] == command[1]:
-                str_display[i] = command[4]
-        return int(str_display)
+        sub_string = str_display.replace(command[1], command[4])
+        return int(sub_string)
 
     # typing
     else: 
         return (current_display * 10) + int(command[1])
     
 
-display = 0
+commands = ["[/3]", "[1->9]", "[oct]", "[*5]", "[2]", "[0->9]", "[3]", "[bksp]", "[*9]"]
 
-commands = ["[3]", "[1->9]", "[oct]", "[*5]", "[2]", "[0->9]", "[3]", "[bksp]", "[*9]"]
+outcomes = {0}
+triples = []
 
-for command in commands:
-    display = microwave(command, display)
-    print(display)
+for i in range(len(commands)):
+    for j in range(len(commands)):
+        for k in range(len(commands)):
+            poss = [commands[i], commands[j], commands[k]]
+            triples.append(poss)
+
+for item in triples:
+    display = 0
+    for command in item:
+        display = microwave(command, display)
+    outcomes.add(display)
+    
+
+sum = 0
+for thing in outcomes:
+    sum += thing
+
+print(sum)
