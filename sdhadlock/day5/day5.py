@@ -10,33 +10,32 @@ Day 5 Advent of Code
 def microwave ( command, current_display ):
     # division 
     if command[1] == '/': 
-        current_display //= int(command[2])
+        return current_display // int(command[2])
 
     # mul
     elif command[1] == '*':
-        current_display *= int(command[2])
+        return current_display * int(command[2])
 
     # bksp
     elif command[1] == 'b':
-        current_display //= 10
+        return current_display // 10
 
     # oct
     elif command[1] == 'o':
-        temp = oct(current_display)
-        current_display = int(temp[2:])
-
+        return int(oct(current_display)[2:]) 
+    
+    
     # replace
     elif command[2] == '-':
-        pass
-        # for char in str(current_display):
-        #     for i in range(len(current_display)):
-        #         if current_display[i] == command[1]:
-        #             current_display[i] = int(command[4])
+        str_display = str(current_display)
+        for i in range(len(str_display)):
+            if str_display[i] == command[1]:
+                str_display[i] = command[4]
+        return int(str_display)
 
     # typing
     else: 
-        current_display * 10
-        current_display += int(command[1])
+        return (current_display * 10) + int(command[1])
     
 
 display = 0
@@ -44,5 +43,5 @@ display = 0
 commands = ["[3]", "[1->9]", "[oct]", "[*5]", "[2]", "[0->9]", "[3]", "[bksp]", "[*9]"]
 
 for command in commands:
-    microwave(command, display)
+    display = microwave(command, display)
     print(display)
