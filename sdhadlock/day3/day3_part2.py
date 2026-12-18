@@ -6,49 +6,33 @@ Day 3 Advent of Coding, Part 2
 with open("input3.txt") as input:
     forests = input.read().splitlines()
 
-dim = 141
+poo = {}
+pee = set()
 
-poo = []
 count = 0
 
-# Make set of all trees location
-# for forest in forests:
-#     temp = []
-#     for i in range(len(forest)):
-#         if forest[i] == '#':
-#             temp.append(i)
-#     poo.append(set(temp))   
+# Make set of all trees location:
+for i in range(len(forests)):
+    temp = []
+    for j in range(len(forests[i])):
+        if forests[i][j] == '#':
+            temp.append(j)
+    poo[i] = temp
 
+# Set of all tree (x,y) to lookup
+for key in poo:
+    for item in poo[key]:
+        pee.add((key,item))
 
+for i in range(len(poo)):
+    for j in poo[i]: 
 
-# for i in range(len(poo)):
-#     for k in range(i + 1, len(poo)):
-#         d = k - i
-#         for n in poo[i]:
-#             if n in poo[k] and n + d in poo[i] and n + d in poo[k]:
-#                 count += 1
+        for k in range(i, len(forests)):            
+            for l in range(j + 1, len(forests[0])): 
+                height = k - i
+                width = l - j
 
-# print(count)
+                if (k, l) in pee and (k - width, l + height) in pee and (i - width, j + height) in pee:
+                    count += 1
 
-"""
-distance of vertices is always same duh its a square .
-
-#...#
-.....
-.....
-.....
-#...#
-
-.#...
-....#
-.....
-#....
-...#.
-
-...#.
-#....
-.....
-....#
-.#...
-
-"""
+print(count)
