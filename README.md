@@ -22,7 +22,7 @@ Bylaws:
 <!-- leaderboard:start -->
 | Rank | Name | Stars | Local score | Days completed |
 |------|------|-------|-------------|----------------|
-| 1 | Michael Grillo | 9 | 29 | 4 |
+| 1 | Michael Grillo | 10 | 33 | 4 |
 | 2 | luddefell | 6 | 24 | 2 |
 | 3 | sdhadlock | 9 | 22 | 4 |
 | 4 | loganprosser | 6 | 10 | 3 |
